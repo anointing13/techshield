@@ -1,0 +1,346 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Techshield Solution - Your First Line Of Digital Defence</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+	
+	<link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+
+	
+	<link rel="stylesheet" href="{% static 'css/flaticon.css' %}">
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{% static 'images/tss-bg.png' %}">
+</head>
+
+<style>
+.career-section {
+  background-color: #f9f9f9;
+}
+
+.job-card {
+  background-color: #ffffff;
+  transition: transform 0.3s, box-shadow 0.3s;
+  border: 1px solid #e0e0e0;
+}
+
+.job-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.job-card h4 {
+  font-size: 1.25rem;
+}
+
+.job-card p {
+  font-size: 0.95rem;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+@media (max-width: 767px) {
+  .job-card {
+    text-align: center;
+  }
+}
+
+
+.job-card p {
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* number of lines to show */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+
+
+</style>
+
+
+<body>
+  <div class="wrap">
+   <div class="container">
+    <div class="row justify-content-between">
+      <div class="col-12 col-md d-flex align-items-center">
+       <p class="mb-0 phone"><span class="mailus">Phone no:</span> <a href="#">+233 1234 567</a> or <span class="mailus">email us:</span> <a href="#">emailsample@email.com</a></p>
+     </div>
+     <div class="col-12 col-md d-flex justify-content-md-end">
+       <div class="social-media">
+        <p class="mb-0 d-flex">
+         <a href="https://www.facebook.com/share/1G73FD6geg/" class="d-flex align-items-center justify-content-center"><span class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+         <a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz" class="d-flex align-items-center justify-content-center"><span class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+         <a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+         <!-- <a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-dribbble"><i class="sr-only">Dribbble</i></span></a> -->
+       </p>
+     </div>
+   </div>
+ </div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+ <div class="container">
+   <a class="navbar-brand" href="{% url 'home' %}">TechShield<span> Solution</span></a>
+   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+     <span class="oi oi-menu"></span> Menu
+   </button>
+
+   <div class="collapse navbar-collapse" id="ftco-nav">
+     <ul class="navbar-nav ml-auto">
+       <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+       <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About</a></li>
+       <li class="nav-item"><a href="{% url 'service' %}" class="nav-link">Services</a></li>
+       <li class="nav-item"><a href="{% url 'download' %}" class="nav-link">downloads</a></li>
+       <li class="nav-item"><a href="{% url 'document' %}" class="nav-link">documentation</a></li>
+       <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact us</a></li>
+       <li class="nav-item cta"><a href="{% url 'consultation' %}" class="nav-link">Consultation</a></li>
+
+     </ul>
+   </div>
+ </div>
+</nav>
+<!-- END nav -->
+
+<section class="hero-wrap hero-wrap-2" style="background-image: url('{% static "images/bg_3.jpg" %}');" data-stellar-background-ratio="0.5">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row no-gutters slider-text align-items-end justify-content-center">
+      <div class="col-md-9 ftco-animate pb-5 text-center">
+        <h1 class="mb-3 bread">Careers</h1>
+        <p class="breadcrumbs"><span class="mr-2"><a href="{% url 'home' %}">Home <i class="fa fa-chevron-right"></i></a></span> <span>Careers <i class="fa fa-chevron-right"></i></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="career-section py-5">
+  <div class="container" style="max-width: 1200px; margin:auto;">
+    <div class="row justify-content-center pb-4">
+      <div class="col-md-12 text-center">
+        <h2 class="mb-3" style="font-size:2rem;">Career <span style="color:#007bff;">Opportunities</span></h2>
+        <p style="font-size:1rem;">Explore our open positions and apply to join our team.</p>
+      </div>
+    </div>
+
+  <div id="jobs-">
+  <div class="row">
+    {% for job in page_obj %}
+    <div class="col-md-6 col-lg-4 mb-4">
+      <div class="job-card p-4 rounded shadow-sm h-100">
+        <h4 class="mb-2">{{ job.title }}</h4>
+        <p><strong>Location:</strong> {{ job.location }}</p>
+        <p>{{ job.description }}</p>
+        <p class="text-muted"><em>Posted at: {{ job.posted_at|date:"M d, Y" }}</em></p>
+        <a href="{% url 'job_detail' job.id %}" class="btn btn-primary mt-2 apply-btn" data-job-id="{{ job.id }}">Apply Now</a>
+      </div>
+    </div>
+    {% empty %}
+    <div class="col-12">
+      <p class="text-center">No jobs available right now. Check back later!</p>
+    </div>
+    {% endfor %}
+  </div>
+
+  <!-- Pagination Controls -->
+  <div class="d-flex justify-content-center mt-4">
+    <nav aria-label="Job pagination">
+      <ul class="pagination">
+        {% if page_obj.has_previous %}
+          <li class="page-item">
+            <a class="page-link pagination-btn" href="?page={{ page_obj.previous_page_number }}">Previous</a>
+          </li>
+        {% else %}
+          <li class="page-item disabled">
+            <span class="page-link">Previous</span>
+          </li>
+        {% endif %}
+
+        {% for num in page_obj.paginator.page_range %}
+          {% if page_obj.number == num %}
+            <li class="page-item active">
+              <span class="page-link">{{ num }}</span>
+            </li>
+          {% else %}
+            <li class="page-item">
+              <a class="page-link pagination-btn" href="?page={{ num }}">{{ num }}</a>
+            </li>
+          {% endif %}
+        {% endfor %}
+
+        {% if page_obj.has_next %}
+          <li class="page-item">
+            <a class="page-link pagination-btn" href="?page={{ page_obj.next_page_number }}">Next</a>
+          </li>
+        {% else %}
+          <li class="page-item disabled">
+            <span class="page-link">Next</span>
+          </li>
+        {% endif %}
+      </ul>
+    </nav>
+  </div>
+</div>
+</div>
+
+<div class="modal fade" id="jobDetailModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-lg modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-body" id="jobDetailContent"></div>
+    </div>
+  </div>
+</div>
+
+<footer class="ftco-footer ftco-footer-2 ftco-section">
+		<div class="container">
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-footer-logo">TechShield<span> Solution</span></h2>
+						<p>Your First Line of Digital Defense, Safeguarding Data, Protecting Privacy, and Securing Your Future.</p>
+						<ul class="ftco-footer-social list-unstyled mt-2">
+							<li class="ftco-animate"><a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09"><span class="fa fa-twitter"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.facebook.com/share/1G73FD6geg/"><span class="fa fa-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz"><span class="fa fa-instagram"></span></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4 ml-md-5">
+						<h2 class="ftco-heading-2">Explore</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'about' %}" class="py-2 d-block">About</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+							<li><a href="{% url 'service' %}" class="py-2 d-block">What We Do</a></li>
+							<li><a href="{% url 'plans_pricing' %}" class="py-2 d-block">Plans &amp; Pricing</a></li>
+							<li><a href="{% url 'refund_policy' %}" class="py-2 d-block">Refund Policy</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Legal</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'download' %}" class="py-2 d-block">Downloads</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Privacy &amp; Policy</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Terms &amp; Conditions</a></li>
+							<li><a href="{% url 'career_list' %}" class="py-2 d-block">Careers</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Have a Questions?</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><span class="icon fa fa-map marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+								<li><a href="#"><span class="icon fa fa-phone"></span><span class="text">+233 1234 567</span></a></li>
+								<li><a href="#"><span class="icon fa fa-paper-plane pr-4"></span><span class="text">info@yourdomain.com</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p>
+					  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved, TechShield Solution
+					</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+<!-- loader -->
+<div id="ftco-loader" class="show fullscreen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+  <svg class="circular" width="80px" height="80px" viewBox="0 0 80 80">
+    <circle class="path-bg" cx="40" cy="40" r="36" fill="none" stroke-width="4" stroke="#eeeeee"/>
+    <circle class="path" cx="40" cy="40" r="36" fill="none" stroke-width="6" stroke-miterlimit="10" stroke="#F96D00" style="stroke-linecap: round; filter: drop-shadow(0 0 6px #F96D00);"><animateTransform attributeName="transform" type="rotate" from="0 40 40" to="360 40 40" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <image href="{% static 'images/tss-bg.png' %}" x="-10" y="-10" width="100" height="100"/>
+  </svg>
+</div>
+
+
+
+
+<!-- jQuery and AJAX Script -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).ready(function() {
+
+  // Apply Now click - load job detail into modal
+  $(document).on('click', '.apply-btn', function(e) {
+    e.preventDefault();
+    let jobId = $(this).data('job-id');
+
+    $.ajax({
+      url: "{% url 'job_detail' 0 %}".replace('0', jobId),
+      type: 'GET',
+      success: function(response) {
+        $('#jobDetailContent').html(response);
+        $('#jobDetailModal').modal('show');
+      },
+      error: function() {
+        alert("An error occurred while loading the job detail.");
+      }
+    });
+  });
+
+  // Pagination click
+  $(document).on('click', '.pagination-btn', function(e) {
+    e.preventDefault();
+    let url = $(this).attr('href');
+
+    $.ajax({
+      url: url,
+      type: 'GET',
+      success: function(data) {
+        let newContent = $(data).find('#jobs-').html();
+        $('#jobs-').html(newContent);
+      },
+      error: function() {
+        alert("Could not load page.");
+      }
+    });
+  });
+
+});
+</script>
+
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+<script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+<script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+<script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+<script src="{% static 'js/scrollax.min.js' %}"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+<script src="{% static 'js/google-map.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>

@@ -1,0 +1,420 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>{{ blog.title }} - TechShield Solution Blog</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+	<link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+	<link rel="stylesheet" href="{% static 'css/flaticon.css' %}">
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{% static 'images/tss-bg.png' %}">
+</head>
+<!-- Custom CSS for hover effect -->
+<style>
+  .recent-hover:hover {
+    background: #f8f9fa;
+    border-radius: 8px;
+    transition: 0.3s;
+    transform: translateY(-3px);
+  }
+</style>
+
+<body>
+  <!-- TOP BAR -->
+  <div class="wrap">
+    <div class="container">
+      <div class="row justify-content-between">
+        <div class="col-12 col-md d-flex align-items-center">
+          <p class="mb-0 phone">
+            <span class="mailus">Phone no:</span> <a href="#">+00 1234 567</a> 
+            or <span class="mailus">email us:</span> <a href="#">emailsample@email.com</a>
+          </p>
+        </div>
+        <div class="col-12 col-md d-flex justify-content-md-end">
+          <div class="social-media">
+            <p class="mb-0 d-flex">
+              <a href="https://www.facebook.com/share/1G73FD6geg/" class="d-flex align-items-center justify-content-center"><span class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+              <a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz" class="d-flex align-items-center justify-content-center"><span class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+              <a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+              <!-- <a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-dribbble"></span></a> -->
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+    <div class="container">
+      <a class="navbar-brand" href="{% url 'home' %}">TechShield<span> Solution</span></a>
+      <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav">
+        <span class="oi oi-menu"></span> Menu
+      </button>
+      <div class="collapse navbar-collapse" id="ftco-nav">
+        <ul class="navbar-nav ml-auto">
+           <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+           <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About</a></li>
+           <li class="nav-item"><a href="{% url 'service' %}" class="nav-link">Services</a></li>
+           <li class="nav-item"><a href="{% url 'download' %}" class="nav-link">downloads</a></li>
+           <li class="nav-item"><a href="{% url 'document' %}" class="nav-link">documentation</a></li>
+           <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact us</a></li>
+           <li class="nav-item cta"><a href="{% url 'consultation' %}" class="nav-link">Consultation</a></li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero-wrap hero-wrap-2" style="background-image: url('{% static "images/bg_3.jpg" %}');" data-stellar-background-ratio="0.5">
+    <div class="overlay"></div>
+    <div class="container">
+      <div class="row no-gutters slider-text align-items-end justify-content-center">
+        <div class="col-md-9 ftco-animate pb-5 text-center">
+          <h1 class="mb-3 bread">{{ blog.title }}</h1>
+          <p class="breadcrumbs">
+            <span class="mr-2"><a href="{% url 'home' %}">Home <i class="fa fa-chevron-right"></i></a></span>
+            <span>Blog <i class="fa fa-chevron-right"></i></span>
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG CONTENT -->
+<section class="ftco-section">
+  <div class="container">
+    <div class="row">
+      <!-- Blog Main Content -->
+      <div class="col-lg-8 ftco-animate">
+        <h2 class="mb-3">{{ blog.title }}</h2>
+        <p class="text-muted">
+          By <strong>{{ blog.author }}</strong> • {{ blog.created_at|date:"F j, Y" }}
+        </p>
+
+        {% if blog.image %}
+          <p><img src="{{ blog.image.url }}" alt="{{ blog.title }}" class="img-fluid mb-4 rounded"></p>
+        {% endif %}
+
+        <div class="mb-5">
+          {{ blog.content|safe }}
+        </div>
+
+        <!-- Tags/Categories -->
+        {% if blog.tags.all %}
+          <div class="mb-4">
+            <h5>Tags:</h5>
+            {% for tag in blog.tags.all %}
+              <span class="badge bg-primary me-1">{{ tag.name }}</span>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        <!-- Share Section -->
+        <div class="mb-5">
+          <h5>Share this post:</h5>
+          <a href="https://www.facebook.com/sharer/sharer.php?u={{ request.build_absolute_uri }}" 
+             target="_blank" class="btn btn-outline-primary btn-sm me-2">
+            <i class="fa fa-facebook"></i> Facebook
+          </a>
+          <a href="https://twitter.com/intent/tweet?url={{ request.build_absolute_uri }}&text={{ blog.title }}" 
+             target="_blank" class="btn btn-outline-info btn-sm me-2">
+            <i class="fa fa-twitter"></i> Twitter
+          </a>
+          <a href="https://wa.me/?text={{ blog.title }} {{ request.build_absolute_uri }}" 
+             target="_blank" class="btn btn-outline-success btn-sm">
+            <i class="fa fa-whatsapp"></i> WhatsApp
+          </a>
+        </div>
+
+
+        <!-- Display Comments -->
+<div id="comment-section">
+  <div class="pt-4">
+    <h4 class="mb-4">Comments</h4>
+    {% for comment in comments %}
+      <div class="mb-3 p-3 border rounded">
+        <h6 class="mb-1">{{ comment.name }}</h6>
+        <small class="text-muted">{{ comment.created_at|date:"F j, Y, g:i a" }}</small>
+        <p class="mt-2">{{ comment.comment }}</p>
+      </div>
+    {% empty %}
+      <p>No comments yet. Be the first to comment!</p>
+    {% endfor %}
+  </div>
+
+  <!-- Pagination -->
+  {% if comments.paginator.num_pages > 1 %}
+  <div class="mt-4 d-flex justify-content-center">
+    <nav aria-label="Comments pagination">
+      <ul class="pagination pagination-sm">
+        
+        <!-- Previous Button -->
+        {% if comments.has_previous %}
+          <li class="page-item">
+            <a class="page-link pagination-link" href="?page={{ comments.previous_page_number }}">Previous</a>
+          </li>
+        {% else %}
+          <li class="page-item disabled">
+            <span class="page-link">Previous</span>
+          </li>
+        {% endif %}
+
+        <!-- Page Numbers -->
+        {% for page_num in comments.paginator.page_range %}
+          {% if comments.number == page_num %}
+            <li class="page-item active">
+              <span class="page-link">{{ page_num }}</span>
+            </li>
+          {% else %}
+            <li class="page-item">
+              <a class="page-link pagination-link" href="?page={{ page_num }}">{{ page_num }}</a>
+            </li>
+          {% endif %}
+        {% endfor %}
+
+        <!-- Next Button -->
+        {% if comments.has_next %}
+          <li class="page-item">
+            <a class="page-link pagination-link" href="?page={{ comments.next_page_number }}">Next</a>
+          </li>
+        {% else %}
+          <li class="page-item disabled">
+            <span class="page-link">Next</span>
+          </li>
+        {% endif %}
+
+      </ul>
+    </nav>
+  </div>
+  {% endif %}
+</div>
+
+
+
+        <!-- Comments Section -->
+        <div class="pt-4 mt-5 border-top">
+          <h4 class="mb-4">Leave a Comment</h4>
+          <form id="commentForm" method="post" action="">
+            {% csrf_token %}
+        <div class="mb-3">
+            <input type="text" name="name" class="form-control" placeholder="Your Name" required>
+            </div>
+        <div class="mb-3">
+            <input type="email" name="email" class="form-control" placeholder="Your Email" required>
+        </div>
+        <div class="mb-3">
+           <textarea name="comment" rows="5" class="form-control" placeholder="Write your comment..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary rounded-pill px-4">Post Comment</button>
+     </form>
+        </div>
+      </div>
+
+      <!-- SIDEBAR -->
+      <div class="col-lg-4 sidebar ftco-animate">
+        <div class="sidebar-box ftco-animate">
+          <h3>Recent Blogs</h3>
+          {% for recent in recent_blogs %}
+            <div class="block-21 mb-4 d-flex recent-hover">
+              {% if recent.image %}
+                <a class="blog-img mr-4" style="background-image: url('{{ recent.image.url }}');"></a>
+              {% endif %}
+              <div class="text">
+                <h3 class="heading">
+                  <a href="{% url 'blog_detail' recent.pk %}">{{ recent.title }}</a>
+                </h3>
+                <div class="meta">
+                  <div><a href="#"><span class="icon-calendar"></span> {{ recent.created_at|date:"F d, Y" }}</a></div>
+                  <div><a href="#"><span class="icon-person"></span> {{ recent.author }}</a></div>
+                </div>
+              </div>
+            </div>
+          {% empty %}
+            <p>No recent blogs available.</p>
+          {% endfor %}
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+<footer class="ftco-footer ftco-footer-2 ftco-section">
+		<div class="container">
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-footer-logo">TechShield<span> Solution</span></h2>
+						<p>Your First Line of Digital Defense, Safeguarding Data, Protecting Privacy, and Securing Your Future.</p>
+						<ul class="ftco-footer-social list-unstyled mt-2">
+							<li class="ftco-animate"><a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09"><span class="fa fa-twitter"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.facebook.com/share/1G73FD6geg/"><span class="fa fa-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz"><span class="fa fa-instagram"></span></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4 ml-md-5">
+						<h2 class="ftco-heading-2">Explore</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'about' %}" class="py-2 d-block">About</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+							<li><a href="{% url 'service' %}" class="py-2 d-block">What We Do</a></li>
+							<li><a href="{% url 'plans_pricing' %}" class="py-2 d-block">Plans &amp; Pricing</a></li>
+							<li><a href="{% url 'refund_policy' %}" class="py-2 d-block">Refund Policy</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Legal</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'download' %}" class="py-2 d-block">Downloads</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Privacy &amp; Policy</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Terms &amp; Conditions</a></li>
+							<li><a href="{% url 'career_list' %}" class="py-2 d-block">Careers</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Have a Questions?</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><span class="icon fa fa-map marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+								<li><a href="#"><span class="icon fa fa-phone"></span><span class="text">+233 1234 567</span></a></li>
+								<li><a href="#"><span class="icon fa fa-paper-plane pr-4"></span><span class="text">info@yourdomain.com</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p>
+					  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved, TechShield Solution
+					</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+
+
+<!-- loader -->
+<div id="ftco-loader" class="show fullscreen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+  <svg class="circular" width="80px" height="80px" viewBox="0 0 80 80">
+    <circle class="path-bg" cx="40" cy="40" r="36" fill="none" stroke-width="4" stroke="#eeeeee"/>
+    <circle class="path" cx="40" cy="40" r="36" fill="none" stroke-width="6" stroke-miterlimit="10" stroke="#F96D00" style="stroke-linecap: round; filter: drop-shadow(0 0 6px #F96D00);"><animateTransform attributeName="transform" type="rotate" from="0 40 40" to="360 40 40" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <image href="{% static 'images/tss-bg.png' %}" x="-10" y="-10" width="100" height="100"/>
+  </svg>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+$(document).on("submit", "#commentForm", function(e){
+    e.preventDefault();
+
+    $.ajax({
+        type: "POST",
+        url: "",
+        data: $(this).serialize(),
+        headers: {"X-Requested-With": "XMLHttpRequest"},
+        success: function(response){
+            // prepend new comment instantly
+            $(".pt-4").prepend(`
+                <div class="mb-3 p-3 border rounded">
+                  <h6 class="mb-1">${response.name}</h6>
+                  <small class="text-muted">${response.created_at}</small>
+                  <p class="mt-2">${response.comment}</p>
+                </div>
+            `);
+
+            // reset form
+            $("#commentForm")[0].reset();
+        }
+    });
+});
+</script>
+
+<!-- AJAX for Pagination (robust, fragment-only) -->
+<script>
+(function () {
+  const section = document.querySelector("#comment-section");
+  if (!section) return;
+
+  function loadComments(url) {
+    fetch(url, { headers: { "X-Requested-With": "XMLHttpRequest" } })
+      .then(r => r.text())
+      .then(html => {
+        const doc = new DOMParser().parseFromString(html, "text/html");
+        const newSection = doc.querySelector("#comment-section");
+        if (newSection) {
+          section.innerHTML = newSection.innerHTML; // only replace the fragment
+          // Optional: update address bar so Back/Forward works
+          try { window.history.pushState({}, "", url); } catch (e) {}
+        }
+      })
+      .catch(console.error);
+  }
+
+  // Intercept clicks on pagination links (even if user clicks inner elements)
+  document.addEventListener("click", function (e) {
+    const a = e.target.closest("a.page-link, a.pagination-link");
+    if (!a) return;
+    // Only handle links inside the comments pagination
+    if (!a.closest("#comment-section")) return;
+
+    e.preventDefault();
+    const url = a.getAttribute("href");
+    if (!url) return;
+    loadComments(url);
+  });
+
+  // Handle back/forward navigation to keep comments in sync
+  window.addEventListener("popstate", function () {
+    loadComments(location.href);
+  });
+})();
+</script>
+
+
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+<script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+<script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+<script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+<script src="{% static 'js/scrollax.min.js' %}"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+<script src="{% static 'js/google-map.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>

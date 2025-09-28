@@ -1,0 +1,337 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Techshield Solution - Your First Line Of Digital Defence</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap 5.3 JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+	
+	<link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+
+	
+	<link rel="stylesheet" href="{% static 'css/flaticon.css' %}">
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{% static 'images/tss-bg.png' %}">
+</head>
+
+<style>
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 0.8rem 1.5rem rgba(0, 0, 0, 0.15);
+}
+
+
+
+</style>
+
+
+<body>
+  <div class="wrap">
+   <div class="container">
+    <div class="row justify-content-between">
+      <div class="col-12 col-md d-flex align-items-center">
+       <p class="mb-0 phone"><span class="mailus">Phone no:</span> <a href="#">+233 1234 567</a> or <span class="mailus">email us:</span> <a href="#">emailsample@email.com</a></p>
+     </div>
+     <div class="col-12 col-md d-flex justify-content-md-end">
+       <div class="social-media">
+        <p class="mb-0 d-flex">
+         <a href="https://www.facebook.com/share/1G73FD6geg/" class="d-flex align-items-center justify-content-center"><span class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+         <a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz" class="d-flex align-items-center justify-content-center"><span class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+         <a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+         <!-- <a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-dribbble"><i class="sr-only">Dribbble</i></span></a> -->
+       </p>
+     </div>
+   </div>
+ </div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+ <div class="container">
+   <a class="navbar-brand" href="{% url 'home' %}">TechShield<span> Solution</span></a>
+   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+     <span class="oi oi-menu"></span> Menu
+   </button>
+
+   <div class="collapse navbar-collapse" id="ftco-nav">
+     <ul class="navbar-nav ml-auto">
+       <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+       <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About</a></li>
+       <li class="nav-item"><a href="{% url 'service' %}" class="nav-link">Services</a></li>
+       <li class="nav-item"><a href="{% url 'download' %}" class="nav-link">downloads</a></li>
+       <li class="nav-item"><a href="{% url 'document' %}" class="nav-link">documentation</a></li>
+       <li class="nav-item"><a href="{% url 'contact' %}" class="nav-link">Contact us</a></li>
+       <li class="nav-item cta"><a href="{% url 'consultation' %}" class="nav-link">Consultation</a></li>
+
+     </ul>
+   </div>
+ </div>
+</nav>
+<!-- END nav -->
+
+<section class="hero-wrap hero-wrap-2" style="background-image: url('{% static "images/bg_3.jpg" %}');" data-stellar-background-ratio="0.5">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row no-gutters slider-text align-items-end justify-content-center">
+      <div class="col-md-9 ftco-animate pb-5 text-center">
+        <h1 class="mb-3 bread">Plans & Pricing</h1>
+        <p class="breadcrumbs"><span class="mr-2"><a href="{% url 'home' %}">Home <i class="fa fa-chevron-right"></i></a></span> <span>Plans & Pricing<i class="fa fa-chevron-right"></i></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+
+<!-- Pricing Section -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="display-5 fw-bold mb-4">Plans & Pricing</h2>
+    <p class="text-muted mb-5">Choose the right plan from our exclusive I.T Solution Services.</p>
+
+    <!-- Plans wrapper -->
+    <div class="row g-4 justify-content-center">
+      {% for plan in plans %}
+      <div class="col-12 col-sm-6 col-lg-4">
+        <div class="card shadow-sm border-0 rounded-4 h-100 position-relative 
+          {% if plan.is_popular %}border border-primary shadow-lg{% endif %}">
+          
+          <!-- Highlight Badge -->
+          {% if plan.is_popular %}
+          <span class="position-absolute top-0 start-50 translate-middle badge rounded-pill bg-primary px-3 py-2 shadow">
+            Most Popular
+          </span>
+          {% endif %}
+
+          <div class="card-body d-flex flex-column p-4">
+            <!-- Title -->
+            <h5 class="card-title fw-bold text-dark">{{ plan.title }}</h5>
+
+            <!-- Description -->
+            <p class="card-text text-muted small mb-3">{{ plan.description }}</p>
+
+            <!-- Price -->
+            <h4 class="fw-bold text-primary mb-4">
+              ${{ plan.price }} <small class="text-muted">/month</small>
+            </h4>
+
+            <!-- Features -->
+            <ul class="list-unstyled text-start mb-4 flex-grow-1">
+              {% for feature in plan.get_features_list %}
+              <li class="mb-2">
+                <i class="fa fa-check text-success me-2"></i> {{ feature }}
+              </li>
+              {% endfor %}
+            </ul>
+        <a href="#" 
+            class="btn {% if plan.is_popular %}btn-primary{% else %}btn-outline-primary{% endif %} w-100 fw-semibold shadow-sm open-inquiry" data-plan="{{ plan.title }}">
+           {{ plan.button_text }}
+        </a>
+       </div>
+        </div>
+      </div>
+      {% empty %}
+      <p class="w-100 text-center text-muted">No plans available right now. Please check back later!</p>
+      {% endfor %}
+    </div>
+
+    <p class="mt-5 text-muted small">
+      All plans come with 24/7 support, expert consultancy, and tailored solutions to your business needs.
+    </p>
+  </div>
+</section>
+
+
+<!-- Bootstrap Modal -->
+<div class="modal fade" id="inquiryModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content rounded-4 shadow">
+      <div class="modal-header">
+        <h5 class="modal-title">Get Started</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <form method="POST" action="{% url 'submit_inquiry' %}">
+        {% csrf_token %}
+        <div class="modal-body text-start">
+          <input type="hidden" name="selected_plan" id="selectedPlanInput">
+
+          <div class="mb-3">
+            <label class="form-label">Company Name</label>
+            <input type="text" name="company_name" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Phone</label>
+            <input type="text" name="phone" class="form-control">
+          </div>
+          <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea name="message" class="form-control"></textarea>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="submit" class="btn btn-primary w-100">Submit Inquiry</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+
+<footer class="ftco-footer ftco-footer-2 ftco-section">
+		<div class="container">
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-footer-logo">TechShield<span> Solution</span></h2>
+						<p>Your First Line of Digital Defense, Safeguarding Data, Protecting Privacy, and Securing Your Future.</p>
+						<ul class="ftco-footer-social list-unstyled mt-2">
+							<li class="ftco-animate"><a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09"><span class="fa fa-twitter"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.facebook.com/share/1G73FD6geg/"><span class="fa fa-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz"><span class="fa fa-instagram"></span></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4 ml-md-5">
+						<h2 class="ftco-heading-2">Explore</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'about' %}" class="py-2 d-block">About</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+							<li><a href="{% url 'service' %}" class="py-2 d-block">What We Do</a></li>
+							<li><a href="{% url 'plans_pricing' %}" class="py-2 d-block">Plans &amp; Pricing</a></li>
+							<li><a href="{% url 'refund_policy' %}" class="py-2 d-block">Refund Policy</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Legal</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'download' %}" class="py-2 d-block">Downloads</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Privacy &amp; Policy</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Terms &amp; Conditions</a></li>
+							<li><a href="{% url 'career_list' %}" class="py-2 d-block">Careers</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Have a Questions?</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><span class="icon fa fa-map marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+								<li><a href="#"><span class="icon fa fa-phone"></span><span class="text">+233 1234 567</span></a></li>
+								<li><a href="#"><span class="icon fa fa-paper-plane pr-4"></span><span class="text">info@yourdomain.com</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p>
+					  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved, TechShield Solution
+					</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+<!-- loader -->
+<div id="ftco-loader" class="show fullscreen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+  <svg class="circular" width="80px" height="80px" viewBox="0 0 80 80">
+    <circle class="path-bg" cx="40" cy="40" r="36" fill="none" stroke-width="4" stroke="#eeeeee"/>
+    <circle class="path" cx="40" cy="40" r="36" fill="none" stroke-width="6" stroke-miterlimit="10" stroke="#F96D00" style="stroke-linecap: round; filter: drop-shadow(0 0 6px #F96D00);"><animateTransform attributeName="transform" type="rotate" from="0 40 40" to="360 40 40" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <image href="{% static 'images/tss-bg.png' %}" x="-10" y="-10" width="100" height="100"/>
+  </svg>
+</div>
+
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+  // Get modal element and initialize Bootstrap modal
+  const modalEl = document.getElementById("inquiryModal");
+  const inquiryModal = new bootstrap.Modal(modalEl, {
+    backdrop: 'static', // optional: prevent closing by clicking outside
+    keyboard: true      // allow ESC to close
+  });
+
+  // Set selected plan when buttons are clicked
+  const inquiryButtons = document.querySelectorAll(".open-inquiry");
+  const planInput = document.getElementById("selectedPlanInput");
+
+  inquiryButtons.forEach(button => {
+    button.addEventListener("click", function (e) {
+      e.preventDefault();
+      planInput.value = this.getAttribute("data-plan");
+      inquiryModal.show();
+    });
+  });
+
+  // Advanced JS: manually handle close buttons inside modal
+  const closeButtons = modalEl.querySelectorAll('[data-bs-dismiss="modal"]');
+  closeButtons.forEach(btn => {
+    btn.addEventListener("click", function () {
+      inquiryModal.hide();
+    });
+  });
+
+  // Optional: hide modal after form submission (prevent default page reload)
+  const form = modalEl.querySelector("form");
+  form.addEventListener("submit", function (e) {
+  });
+});
+</script>
+
+
+
+
+
+
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+<script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+<script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+<script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+<script src="{% static 'js/scrollax.min.js' %}"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+<script src="{% static 'js/google-map.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+
+</body>
+</html>

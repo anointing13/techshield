@@ -1,0 +1,415 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Techshield Solution - Your First Line Of Digital Defence</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  
+  <link href="https://fonts.googleapis.com/css?family=Montserrat:200,300,400,500,600,700,800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+
+  <link rel="stylesheet" href="{% static 'css/animate.css' %}">
+	
+	<link rel="stylesheet" href="{% static 'css/owl.carousel.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/owl.theme.default.min.css' %}">
+	<link rel="stylesheet" href="{% static 'css/magnific-popup.css' %}">
+
+	
+	<link rel="stylesheet" href="{% static 'css/flaticon.css' %}">
+	<link rel="stylesheet" href="{% static 'css/style.css' %}">
+
+  <link rel="icon" type="image/png" sizes="32x32" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="48x48" href="{% static 'images/tss-bg.png' %}">
+  <link rel="icon" type="image/png" sizes="64x64" href="{% static 'images/tss-bg.png' %}">
+</head>
+<body>
+  <div class="wrap">
+   <div class="container">
+    <div class="row justify-content-between">
+      <div class="col-12 col-md d-flex align-items-center">
+       <p class="mb-0 phone"><span class="mailus">Phone no:</span> <a href="#">+233 1234 567</a> or <span class="mailus">email us:</span> <a href="#">emailsample@email.com</a></p>
+     </div>
+     <div class="col-12 col-md d-flex justify-content-md-end">
+       <div class="social-media">
+        <p class="mb-0 d-flex">
+         <a href="https://www.facebook.com/share/1G73FD6geg/" class="d-flex align-items-center justify-content-center"><span class="fa fa-facebook"><i class="sr-only">Facebook</i></span></a>
+         <a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz" class="d-flex align-items-center justify-content-center"><span class="fa fa-twitter"><i class="sr-only">Twitter</i></span></a>
+         <a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09" class="d-flex align-items-center justify-content-center"><span class="fa fa-instagram"><i class="sr-only">Instagram</i></span></a>
+         <!-- <a href="#" class="d-flex align-items-center justify-content-center"><span class="fa fa-dribbble"><i class="sr-only">Dribbble</i></span></a> -->
+       </p>
+     </div>
+   </div>
+ </div>
+</div>
+</div>
+
+<nav class="navbar navbar-expand-lg navbar-dark ftco_navbar bg-dark ftco-navbar-light" id="ftco-navbar">
+ <div class="container">
+   <a class="navbar-brand" href="{% url 'home' %}">TechShield<span> Solution</span></a>
+   <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
+     <span class="oi oi-menu"></span> Menu
+   </button>
+
+   <div class="collapse navbar-collapse" id="ftco-nav">
+     <ul class="navbar-nav ml-auto">
+       <li class="nav-item"><a href="{% url 'home' %}" class="nav-link">Home</a></li>
+       <li class="nav-item"><a href="{% url 'about' %}" class="nav-link">About</a></li>
+       <li class="nav-item active"><a href="{% url 'service' %}" class="nav-link">Services</a></li>
+       <li class="nav-item"><a href="{% url 'download' %}" class="nav-link">downloads</a></li>
+       <li class="nav-item"><a href="{% url 'document' %}" class="nav-link">documentation</a></li>
+       <li class="nav-item"><a href="contact.html" class="nav-link">Contact us</a></li>
+       <li class="nav-item cta"><a href="{% url 'consultation' %}" class="nav-link">Consultation</a></li>
+
+     </ul>
+   </div>
+ </div>
+</nav>
+<!-- END nav -->
+
+<section class="hero-wrap hero-wrap-2" style="background-image: url('{% static "images/bg_3.jpg" %}');" data-stellar-background-ratio="0.5">
+  <div class="overlay"></div>
+  <div class="container">
+    <div class="row no-gutters slider-text align-items-end justify-content-center">
+      <div class="col-md-9 ftco-animate pb-5 text-center">
+        <h1 class="mb-3 bread">Services</h1>
+        <p class="breadcrumbs"><span class="mr-2"><a href="{% url 'home' %}">Home <i class="fa fa-chevron-right"></i></a></span> <span>Services <i class="fa fa-chevron-right"></i></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="ftco-section services-section">
+  <div class="container">
+   <div class="row justify-content-center pb-5">
+    <div class="col-md-6 heading-section text-center ftco-animate">
+      <h2 class="mb-4">Our Exclusive <span>I.T Solution</span> Services</h2>
+    </div>
+  </div>
+  <div class="row d-flex no-gutters">
+    <div class="col-md-3 d-flex align-self-stretch ftco-animate">
+      <div class="media block-6 services d-block">
+       <div class="line"></div>
+       <div class="icon"><span class="flaticon-web-programming"></span></div>
+       <div class="media-body">
+        <h3 class="heading mb-3">Software Engineering</h3>
+        <p>Design and develop custom software solutions.</p>
+        <p>Maintain and update existing applications.</p>
+        <p>Optimize software performance and security.</p>
+        <p>Integrate systems for seamless operations.</p>
+        <p>Provide software testing and quality assurance.</p>
+      </div>
+    </div>      
+  </div>
+  <div class="col-md-3 d-flex align-self-stretch ftco-animate">
+    <div class="media block-6 services d-block">
+     <div class="line"></div>
+     <div class="icon"><span class="flaticon-stats"></span></div>
+     <div class="media-body">
+      <h3 class="heading mb-3">Security Analysis</h3>
+      <p>Identify vulnerabilities in networks, systems, and applications.</p>
+      <p>Evaluate potential threats and risks.</p>
+      <p>Test security controls and configurations.</p>
+      <p>Recommend mitigation strategies.</p>
+      <p>Monitor for suspicious activities and breaches.</p>
+    </div>
+  </div>    
+</div>
+<div class="col-md-3 d-flex align-self-stretch ftco-animate">
+  <div class="media block-6 services d-block">
+   <div class="line"></div>
+   <div class="icon"><span class="flaticon-secure"></span></div>
+   <div class="media-body">
+    <h3 class="heading mb-3">I.T Security</h3>
+    <p>Networking & Cybersecurity Solutions.</p>
+    <p>Ethical Hacking & Penetration Testing.</p>
+    <p>Surveillance & Access Control.</p>
+    <p>Training & Consultancy</p>
+  </div>
+</div>      
+</div>
+<div class="col-md-3 d-flex align-self-stretch ftco-animate">
+  <div class="media block-6 services d-block">
+   <div class="line"></div>
+   <div class="icon"><span class="flaticon-presentation"></span></div>
+   <div class="media-body">
+    <h3 class="heading mb-3">UX/UI Strategy</h3>
+    <p>Conduct user research and analysis.</p>
+    <p>Create wireframes and interactive prototypes.</p>
+    <p>Design intuitive and responsive interfaces.</p>
+    <p>Ensure accessibility and usability compliance.</p>
+    <p>Perform usability testing and improvements.</p>
+  </div>
+</div>      
+</div>
+</div>
+</div>
+</section>
+
+	<section class="ftco-section ftco-no-pt">
+		<div class="container">
+			<div class="row justify-content-center pb-5">
+				<div class="col-md-12 heading-section text-center ftco-animate">
+					<h2 class="mb-4">Our Strategic <span>Work</span></h2>
+				</div>
+			</div>
+			<div class="row">
+     {% for work in works %}
+    <div class="col-md-6 col-lg-3 ftco-animate">
+        <div class="project">
+            <div class="img">
+                {% if work.image %}
+                    <img src="{{ work.image.url }}" class="img-fluid" alt="{{ work.title }}">
+                {% else %}
+                    <img src="{% static 'images/work-1.jpg' %}" class="img-fluid" alt="Default Image">
+                {% endif %}
+            </div>
+            <div class="text text-center">
+                <span>{{ work.title }}</span>
+                <h3><a href="{% url 'project' work.id %}">{{ work.description|truncatewords:6 }}</a></h3>
+            </div>
+            <a href="{% if work.image %}{{ work.image.url }}{% else %}{% static 'images/work-1.jpg' %}{% endif %}" 
+               class="icon image-popup d-flex justify-content-center align-items-center">
+                <span class="fa fa-expand"></span>
+            </a>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+<div class="pagination d-flex justify-content-center mt-4">
+    <ul class="pagination">
+        {% if works.has_previous %}
+            <li class="page-item">
+                <a class="page-link" href="?page={{ works.previous_page_number }}">Previous</a>
+            </li>
+        {% endif %}
+
+        {% for num in works.paginator.page_range %}
+            {% if works.number == num %}
+                <li class="page-item active">
+                    <span class="page-link">{{ num }}</span>
+                </li>
+            {% else %}
+                <li class="page-item">
+                    <a class="page-link" href="?page={{ num }}">{{ num }}</a>
+                </li>
+            {% endif %}
+        {% endfor %}
+
+        {% if works.has_next %}
+            <li class="page-item">
+                <a class="page-link" href="?page={{ works.next_page_number }}">Next</a>
+            </li>
+        {% endif %}
+    </ul>
+</div>
+
+				
+	</section>
+
+<section class="ftco-section bg-light ftco-faqs">
+ <div class="container">
+  <div class="row">
+   <div class="col-lg-6 order-md-last">
+    <div class="img img-video d-flex align-self-stretch align-items-center justify-content-center justify-content-md-center mb-4 mb-sm-0" style="background-image:url('{% static "images/about.jpg" %}');">
+    </div>
+    <div class="d-flex mt-3">
+     <div class="img img-2 mr-md-2 w-100" style="background-image:url('{% static "images/about-1.jpg" %}');"></div>
+     <div class="img img-2 ml-md-2 w-100" style="background-image:url('{% static "images/about-2.jpg" %}');"></div>
+   </div>
+ </div>
+
+<div class="col-lg-6">
+	<div class="heading-section mb-5 mt-5 mt-lg-0">
+		<h2 class="mb-3">Frequently Asked Questions</h2>
+	</div>
+	<div id="accordion" class="myaccordion w-100" aria-multiselectable="true">
+		
+		<!-- FAQ 1 -->
+		<div class="card">
+			<div class="card-header p-0" id="headingOne">
+				<h2 class="mb-0">
+					<button href="#collapseOne" class="d-flex py-3 px-4 align-items-center justify-content-between btn btn-link" data-parent="#accordion" data-toggle="collapse" aria-expanded="true" aria-controls="collapseOne">
+						<p class="mb-0">How can Techshield Solution help my business?</p>
+						<i class="fa" aria-hidden="true"></i>
+					</button>
+				</h2>
+			</div>
+			<div class="collapse show" id="collapseOne" role="tabpanel" aria-labelledby="headingOne">
+				<div class="card-body py-3 px-0">
+					<ol>
+						<li>We design and develop custom software tailored to your needs.</li>
+						<li>We optimize system performance and ensure strong security.</li>
+						<li>We integrate your systems for smooth business operations.</li>
+						<li>We protect your networks and applications from cyber threats.</li>
+						<li>We improve user experience with modern UX/UI strategies.</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+
+		<!-- FAQ 2 -->
+		<div class="card">
+			<div class="card-header p-0" id="headingTwo" role="tab">
+				<h2 class="mb-0">
+					<button href="#collapseTwo" class="d-flex py-3 px-4 align-items-center justify-content-between btn btn-link" data-parent="#accordion" data-toggle="collapse" aria-expanded="false" aria-controls="collapseTwo">
+						<p class="mb-0">How long does it take to build a web app or software solution?</p>
+						<i class="fa" aria-hidden="true"></i>
+					</button>
+				</h2>
+			</div>
+			<div class="collapse" id="collapseTwo" role="tabpanel" aria-labelledby="headingTwo">
+				<div class="card-body py-3 px-0">
+					<ol>
+						<li>Simple websites may take a few weeks.</li>
+						<li>Complex web apps or enterprise software may take a few months.</li>
+						<li>Timelines depend on project requirements, features, and integrations.</li>
+						<li>We always provide clear project milestones and progress updates.</li>
+						<li>Our agile approach ensures faster delivery without compromising quality.</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+
+		<!-- FAQ 3 -->
+		<div class="card">
+			<div class="card-header p-0" id="headingThree" role="tab">
+				<h2 class="mb-0">
+					<button href="#collapseThree" class="d-flex py-3 px-4 align-items-center justify-content-between btn btn-link" data-parent="#accordion" data-toggle="collapse" aria-expanded="false" aria-controls="collapseThree">
+						<p class="mb-0">Can I partner or collaborate with Techshield Solution?</p>
+						<i class="fa" aria-hidden="true"></i>
+					</button>
+				</h2>
+			</div>
+			<div class="collapse" id="collapseThree" role="tabpanel" aria-labelledby="headingTwo">
+				<div class="card-body py-3 px-0">
+					<ol>
+						<li>Yes, we welcome business collaborations and partnerships.</li>
+						<li>We work with startups, enterprises, and government sectors.</li>
+						<li>You can engage us for software engineering, IT security, or consultancy.</li>
+						<li>We also offer white-label services for agencies.</li>
+						<li>Contact us to discuss potential collaboration opportunities.</li>
+					</ol>
+				</div>
+			</div>
+		</div>
+
+		<!-- FAQ 4 -->
+		<div class="card">
+			<div class="card-header p-0" id="headingFour" role="tab">
+				<h2 class="mb-0">
+					<button href="#collapseFour" class="d-flex py-3 px-4 align-items-center justify-content-between btn btn-link" data-parent="#accordion" data-toggle="collapse" aria-expanded="false" aria-controls="collapseFour">
+						<p class="mb-0">What are the requirements to work with Techshield Solution?</p>
+						<i class="fa" aria-hidden="true"></i>
+					</button>
+				</h2>
+			</div>
+			<div class="collapse" id="collapseFour" role="tabpanel" aria-labelledby="headingTwo">
+				<div class="card-body py-3 px-0">
+					<p>All we need from you is a clear outline of your project goals, requirements, and expectations. Our team will then analyze your needs, create a proposal, and guide you through the process. We adapt to businesses of all sizes, from startups to enterprises.</p>
+				</div>
+			</div>
+		</div>
+
+	</div>
+</div>
+
+</div>
+ </div>
+	</section>
+	
+
+<footer class="ftco-footer ftco-footer-2 ftco-section">
+		<div class="container">
+			<div class="row mb-5">
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-footer-logo">TechShield<span> Solution</span></h2>
+						<p>Your First Line of Digital Defense, Safeguarding Data, Protecting Privacy, and Securing Your Future.</p>
+						<ul class="ftco-footer-social list-unstyled mt-2">
+							<li class="ftco-animate"><a href="https://x.com/TSS_WALLET?t=SxjfHJ9_xjTBA9firWVW8A&s=09"><span class="fa fa-twitter"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.facebook.com/share/1G73FD6geg/"><span class="fa fa-facebook"></span></a></li>
+							<li class="ftco-animate"><a href="https://www.instagram.com/tss_wallet?igsh=cm11N21mdGNnZWgz"><span class="fa fa-instagram"></span></a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4 ml-md-5">
+						<h2 class="ftco-heading-2">Explore</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'about' %}" class="py-2 d-block">About</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+							<li><a href="{% url 'service' %}" class="py-2 d-block">What We Do</a></li>
+							<li><a href="{% url 'plans_pricing' %}" class="py-2 d-block">Plans &amp; Pricing</a></li>
+							<li><a href="{% url 'refund_policy' %}" class="py-2 d-block">Refund Policy</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Legal</h2>
+						<ul class="list-unstyled">
+							<li><a href="{% url 'download' %}" class="py-2 d-block">Downloads</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Privacy &amp; Policy</a></li>
+							<li><a href="{% url 'document' %}" class="py-2 d-block">Terms &amp; Conditions</a></li>
+							<li><a href="{% url 'career_list' %}" class="py-2 d-block">Careers</a></li>
+							<li><a href="{% url 'contact' %}" class="py-2 d-block">Contact</a></li>
+						</ul>
+					</div>
+				</div>
+				<div class="col-md">
+					<div class="ftco-footer-widget mb-4">
+						<h2 class="ftco-heading-2">Have a Questions?</h2>
+						<div class="block-23 mb-3">
+							<ul>
+								<li><span class="icon fa fa-map marker"></span><span class="text">203 Fake St. Mountain View, San Francisco, California, USA</span></li>
+								<li><a href="#"><span class="icon fa fa-phone"></span><span class="text">+233 1234 567</span></a></li>
+								<li><a href="#"><span class="icon fa fa-paper-plane pr-4"></span><span class="text">info@yourdomain.com</span></a></li>
+							</ul>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="row">
+				<div class="col-md-12 text-center">
+
+					<p>
+					  Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved, TechShield Solution
+					</p>
+					</div>
+				</div>
+			</div>
+		</footer>
+
+
+
+<!-- loader -->
+<div id="ftco-loader" class="show fullscreen" style="position: fixed; top: 0; left: 0; width: 100%; height: 100%; display: flex; justify-content: center; align-items: center; z-index: 9999;">
+  <svg class="circular" width="80px" height="80px" viewBox="0 0 80 80">
+    <circle class="path-bg" cx="40" cy="40" r="36" fill="none" stroke-width="4" stroke="#eeeeee"/>
+    <circle class="path" cx="40" cy="40" r="36" fill="none" stroke-width="6" stroke-miterlimit="10" stroke="#F96D00" style="stroke-linecap: round; filter: drop-shadow(0 0 6px #F96D00);"><animateTransform attributeName="transform" type="rotate" from="0 40 40" to="360 40 40" dur="1.2s" repeatCount="indefinite"/>
+    </circle>
+    <image href="{% static 'images/tss-bg.png' %}" x="-10" y="-10" width="100" height="100"/>
+  </svg>
+</div>
+
+<script src="{% static 'js/jquery.min.js' %}"></script>
+<script src="{% static 'js/jquery-migrate-3.0.1.min.js' %}"></script>
+<script src="{% static 'js/popper.min.js' %}"></script>
+<script src="{% static 'js/bootstrap.min.js' %}"></script>
+<script src="{% static 'js/jquery.easing.1.3.js' %}"></script>
+<script src="{% static 'js/jquery.waypoints.min.js' %}"></script>
+<script src="{% static 'js/jquery.stellar.min.js' %}"></script>
+<script src="{% static 'js/owl.carousel.min.js' %}"></script>
+<script src="{% static 'js/jquery.magnific-popup.min.js' %}"></script>
+<script src="{% static 'js/jquery.animateNumber.min.js' %}"></script>
+<script src="{% static 'js/scrollax.min.js' %}"></script>
+<script src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBVWaKrjvy3MaE7SQ74_uJiULgl1JY0H2s&sensor=false"></script>
+<script src="{% static 'js/google-map.js' %}"></script>
+<script src="{% static 'js/main.js' %}"></script>
+
+
+</body>
+</html>
